@@ -1,9 +1,10 @@
 # **Spacebattle Plugin**
 ## Features:
 ### Items:
-<p>Raw Shield Crystal</p>
-<p>Refined Shield Crystal</p>
-<p>Charged Shield Crystal</p>
+<p><strong>Raw Shield Crystal</strong></p>
+<p><strong>Refined Shield Crystal</strong></p>
+<p><strong>Charged Shield Crystal</strong><br>
+Clicking on a shield block uses the crystal and increases the shield power, if possible. </p>
 <h3>Commands:</h3>
 <p><strong>/shildcristal set &lt;game&gt; &lt;team&gt;</strong><br>
 Sets the shield crystal spawner for the given team in the given game to the block you‘re looking at. </p>
@@ -14,4 +15,4 @@ gets the locations and values for each shield from the given team of the given g
 <p><strong>/shields set [front|left|right|back] &lt;game&gt; &lt;team&gt;</strong><br>
 Sets the given shield for the given team of the given game to the block you‘re looking at. </p>
 <p><strong>/shields hit [front|left|right|back] &lt;game&gt; &lt;team&gt;</strong><br>
-Reduces the shield level for the given shield of the given team of the given game, if possible. </p>
+Reduces the shield power for the given shield of the given team of the given game, if possible. </p>
