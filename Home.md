@@ -29,3 +29,4 @@ adds a teleporter from the block you're looking at to the given position. </p>
 removes the teleporter from the block you're looking at. </p>
 <h3>Mechanics:</h3>
 <p>-stepping on a pressure plate that is set as a teleporter will teleport you to the defined destination.</p>
+<p>-shield power will be shown as a 3 block column of sea lanterns and cyan glass above the shield block.</p>
