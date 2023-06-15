@@ -27,6 +27,10 @@ removes the converter with the given index. </p>
 adds a teleporter from the block you're looking at to the given position. </p>
 <p><strong>/teleportpad remove</strong><br>
 removes the teleporter from the block you're looking at. </p>
+<p><strong>/spacebattle add &lt;number of teams&gt;</strong><br>
+creates a new spacebattle game with the specified number of teams. </p>
+<p><strong>/spacebattle remove &lt;index&gt;</strong><br>
+removes the spacebattle game with the specified index. </p>
 <h3>Mechanics:</h3>
 <p>-stepping on a pressure plate that is set as a teleporter will teleport you to the defined destination.</p>
 <p>-shield power will be shown as a 3 block column of sea lanterns and cyan glass above the shield block.</p>
